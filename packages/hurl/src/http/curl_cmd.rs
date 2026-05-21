@@ -244,6 +244,7 @@ fn other_options_params(
     output: Option<&Output>,
     options: &ClientOptions,
 ) -> Vec<String> {
+    // Get curl options from all the client option.
     let mut args = options.curl_args();
 
     // --output is not an option of the HTTP client, we deal with it here:
